@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/1932428738_166315690_223132457.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/3395203541_2840115676_1348523945.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/12960489_4274975392_2060110803.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/3068882696_2840115676_746037143.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/3395203541_1895927338_1595767639.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task3/3395203541_2840115676_318499946.mp4'

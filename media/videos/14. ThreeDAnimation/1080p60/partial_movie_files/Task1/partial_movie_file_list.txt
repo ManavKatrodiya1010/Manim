@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/3672712137_796221049_223132457.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/4122998560_2840115676_3301226498.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/4122998560_1210799771_3601195045.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/4122998560_2840115676_1523313830.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/2010188320_3683879236_3610947481.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task1/661962035_2840115676_1635531121.mp4'

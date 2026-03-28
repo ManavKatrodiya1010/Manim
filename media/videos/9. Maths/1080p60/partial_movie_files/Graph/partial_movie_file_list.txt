@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2257293077_457066426_223132457.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2135761390_2574473371_1375908360.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2135761390_3498488425_2863553464.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2135761390_2574473371_219382736.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2135761390_2494382123_3977009008.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Graph/2135761390_2574473371_3455263224.mp4'

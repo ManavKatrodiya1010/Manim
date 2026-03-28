@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2257293077_4245089689_223132457.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2574473371_3239007621.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_1956628526_1895749149.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2574473371_179832296.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_526070587_3489635306.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2574473371_3996627374.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_3917849896_1273766198.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2574473371_3666793711.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2660014792_2105852845.mp4'
+file 'file:D:/Manim/media/videos/3. Transformation/1080p60/partial_movie_files/Task4/2135761390_2574473371_3828023721.mp4'

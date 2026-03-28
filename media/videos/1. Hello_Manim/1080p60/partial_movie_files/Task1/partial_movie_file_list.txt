@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2257293077_215796530_223132457.mp4'
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2135761390_1432596116_566382359.mp4'
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2135761390_2405059268_2957859676.mp4'
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2135761390_1432596116_102047263.mp4'
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2135761390_1909023047_3164631336.mp4'
+file 'file:D:/Manim/media/videos/1. Hello_Manim/1080p60/partial_movie_files/Task1/2135761390_1432596116_2291426218.mp4'

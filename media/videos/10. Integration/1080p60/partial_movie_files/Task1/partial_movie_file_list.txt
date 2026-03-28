@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2257293077_521615572_223132457.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_2574473371_3185672367.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_13281701_2318590353.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_2574473371_2480723323.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_3448159841_3198077358.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_2574473371_2502253069.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_1019467359_1727636905.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_2574473371_2229801477.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_1545262466_479863491.mp4'
+file 'file:D:/Manim/media/videos/10. Integration/1080p60/partial_movie_files/Task1/2135761390_2574473371_4123766233.mp4'

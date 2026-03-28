@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2257293077_2501953598_223132457.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2574473371_3814896732.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_1556845081_17138212.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2574473371_3687925877.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2950639928_3908560773.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2574473371_2758623435.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2278963960_150712584.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2574473371_2121741058.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_1486428499_1348197560.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/Task2/2135761390_2574473371_2475209118.mp4'

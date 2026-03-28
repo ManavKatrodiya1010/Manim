@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task4/2262671645_2120938948_846233828.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task4/1822328603_776203151_3760920628.mp4'
+file 'file:D:/Manim/media/videos/7. Camera_Movement/1080p60/partial_movie_files/Task4/1822328603_2840115676_1724206887.mp4'

@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2257293077_750020956_223132457.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2574473371_1842169038.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_3131523266_17138212.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2574473371_288561825.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_3362004031_3047638016.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2574473371_589810327.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2245299229_4058108362.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2574473371_2949538656.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_3804334251_1088924627.mp4'
+file 'file:D:/Manim/media/videos/9. Maths/1080p60/partial_movie_files/DerivativeIntro/2135761390_2574473371_1857033966.mp4'

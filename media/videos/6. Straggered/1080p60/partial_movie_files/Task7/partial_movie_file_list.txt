@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/6. Straggered/1080p60/partial_movie_files/Task7/2257293077_1373313115_223132457.mp4'
+file 'file:D:/Manim/media/videos/6. Straggered/1080p60/partial_movie_files/Task7/2135761390_2574473371_2004761778.mp4'
+file 'file:D:/Manim/media/videos/6. Straggered/1080p60/partial_movie_files/Task7/2135761390_1395216951_2873729818.mp4'
+file 'file:D:/Manim/media/videos/6. Straggered/1080p60/partial_movie_files/Task7/2135761390_2574473371_3019760544.mp4'

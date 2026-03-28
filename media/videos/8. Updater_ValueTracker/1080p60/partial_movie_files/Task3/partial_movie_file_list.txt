@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2257293077_3538016996_223132457.mp4'
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2135761390_2574473371_390507670.mp4'
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2135761390_712760163_17138212.mp4'
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2135761390_2574473371_2696720833.mp4'
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2135761390_1486428499_950598183.mp4'
+file 'file:D:/Manim/media/videos/8. Updater_ValueTracker/1080p60/partial_movie_files/Task3/2135761390_2574473371_2781480739.mp4'

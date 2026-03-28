@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/3672712137_1554915843_223132457.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_2840115676_853077531.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_2710119807_2678290055.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_2840115676_222379414.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_4047724891_10794911.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_2840115676_1336912641.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_1903002013_646620225.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/4122998560_2840115676_3793369703.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/2010188320_3168159723_1660611539.mp4'
+file 'file:D:/Manim/media/videos/14. ThreeDAnimation/1080p60/partial_movie_files/Task2/1453584485_2840115676_2381823561.mp4'

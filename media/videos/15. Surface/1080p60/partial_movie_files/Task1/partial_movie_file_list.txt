@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/1331619278_3871743067_223132457.mp4'
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/4261594700_2840115676_2846506073.mp4'
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/4261594700_2444943896_1563424572.mp4'
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/4261594700_2840115676_1490788803.mp4'
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/2165450730_3168159723_47991072.mp4'
+file 'file:D:/Manim/media/videos/15. Surface/1080p60/partial_movie_files/Task1/1353043484_2840115676_35887879.mp4'

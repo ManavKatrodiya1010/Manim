@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/3841287761_366823495_2238813558.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/2982650044_2840115676_3832448631.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/2982650044_1223643363_770355696.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/2982650044_2840115676_803634832.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/2982650044_4154034495_4019936200.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/2982650044_2840115676_1359427719.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/1614696928_3168159723_133857767.mp4'
+file 'file:D:/Manim/media/videos/16. Parametric_Surface/1080p60/partial_movie_files/Task3/1286437176_2840115676_1864719255.mp4'
